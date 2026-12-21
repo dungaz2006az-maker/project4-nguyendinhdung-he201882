@@ -1,0 +1,6 @@
+runs/
+*.vcd
+*.vvp
+*.fst
+__pycache__/
+.DS_Store

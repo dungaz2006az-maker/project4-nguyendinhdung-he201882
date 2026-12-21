@@ -1,0 +1,5 @@
+LDI r1, 'O'
+LDI r2, 'K'
+LDI r3, '!'
+LDI r4, '\r'
+LDI r5, '\n'
